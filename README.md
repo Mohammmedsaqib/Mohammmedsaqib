@@ -6,7 +6,7 @@ Software Developer
 
 I am a graduate at SR University.
 
-* 🌍  I'm based in Telangan,India
+* 🌍  I'm based in Hyderabad,India
 * ✉️  You can contact me at [saqibrahman2048@gmail.com](mailto:saqibrahman2048@gmail.com)
 * 🧠  I'm currently learning AI & Data Analytics
 * 👥  I'm looking to collaborate on AI Powered Projects
