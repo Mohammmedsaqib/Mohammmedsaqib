@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Software Developer
 ------------------
 
-I am Final Year Student at SR University.
+I am a graduate at SR University.
 
 * 🌍  I'm based in Telangan,India
 * ✉️  You can contact me at [saqibrahman2048@gmail.com](mailto:saqibrahman2048@gmail.com)
